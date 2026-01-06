@@ -20,5 +20,20 @@
 3. Import database
 4. Run on `http://localhost/auth-system/`
 
+Database:
+CREATE DATABASE auth_system;
+
+USE auth_system;
+
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    full_name VARCHAR(100),
+    email VARCHAR(100) UNIQUE,
+    password VARCHAR(255),
+    phone VARCHAR(15),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+select * from users;
+
 ## Author
 Pranjal Bodke
